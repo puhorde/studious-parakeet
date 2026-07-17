@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shri Zog Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(to right,#ff9900,#ff6600);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:10px;
+}
+
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+.search-box input{
+    width:70%;
+    padding:12px;
+    border:1px solid #ccc;
+}
+
+.search-box button{
+    padding:12px 20px;
+    background:#ff6600;
+    color:white;
+    border:none;
+}
+
+.section-title{
+    text-align:center;
+    margin:30px 0;
+    font-size:32px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.product{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.product img{
+    width:100%;
+}
+
+.product-content{
+    padding:15px;
+}
+
+.product-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.buy-btn{
+    width:100%;
+    padding:10px;
+    background:#ff6600;
+    color:white;
+    border:none;
+    margin-top:10px;
+}
+
+.categories{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.category{
+    background:white;
+    padding:20px;
+    width:200px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.about{
+    background:white;
+    padding:40px;
+    margin:20px;
+}
+
+.contact{
+    background:white;
+    padding:40px;
+    margin:20px;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.contact button{
+    background:#ff6600;
+    color:white;
+    border:none;
+    padding:12px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Shri Zog Shop</h1>
+<p>Your Trusted Online Shopping Store</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Categories</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Welcome To Shri Zog Shop</h1>
+<p>Best Deals, Best Prices, Fast Delivery</p>
+</section>
+
+<div class="search-box">
+<input type="text" placeholder="Search Products">
+<button>Search</button>
+</div>
+
+<h2 class="section-title">Featured Products</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://via.placeholder.com/300x200">
+<div class="product-content">
+<h3>Smart Phone</h3>
+<p>Latest Android Smartphone</p>
+<p class="price">₹15,999</p>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x200">
+<div class="product-content">
+<h3>Laptop</h3>
+<p>High Performance Laptop</p>
+<p class="price">₹49,999</p>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x200">
+<div class="product-content">
+<h3>Headphone</h3>
+<p>Wireless Bluetooth Headphone</p>
+<p class="price">₹2,499</p>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x200">
+<div class="product-content">
+<h3>Smart Watch</h3>
+<p>Fitness & Health Tracking</p>
+<p class="price">₹3,999</p>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+</div>
+
+<h2 class="section-title">Categories</h2>
+
+<div class="categories">
+<div class="category">Electronics</div>
+<div class="category">Fashion</div>
+<div class="category">Shoes</div>
+<div class="category">Books</div>
+<div class="category">Beauty</div>
+<div class="category">Home Items</div>
+</div>
+
+<div class="about">
+<h2>About Us</h2>
+<p>
+Welcome to Shri Zog Shop. We provide quality products at affordable prices.
+Our mission is to make online shopping easy, safe and enjoyable for everyone.
+We offer electronics, fashion products, home essentials and much more.
+Customer satisfaction is our first priority.
+</p>
+</div>
+
+<div class="contact">
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+</div>
+
+<footer>
+<h3>Shri Zog Shop</h3>
+<p>Email: officialshrizog@gmail.com</p>
+<p>Phone: +91 0000000000</p>
+<p>© 2026 Shri Zog Shop. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
